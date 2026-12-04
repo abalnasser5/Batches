@@ -1,6 +1,6 @@
 /* Adwan Batch Finder - offline cache (bump VERSION on each release) */
-var VERSION = "v16";
-var CORE = ["./", "index.html", "manifest.webmanifest", "icon-192-v7.png", "icon-512-v7.png", "apple-touch-icon-v7.png"];
+var VERSION = "v20";
+var CORE = ["./", "index.html", "manifest.webmanifest", "icon-512-v10.png", "icon-1024-v10.png", "apple-touch-icon-v10.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));
 });
